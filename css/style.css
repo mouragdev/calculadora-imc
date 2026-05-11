@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient( 178.7deg,  rgba(72,75,139,1) 1.7%, rgba(27,8,58,1) 63% );
+}
+
+
+main {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+main article {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 2rem;
+    width: 35%;
+    height: 75vh;
+}
+
+
+main article h1 {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: uppercase;
+    color: white;
+}
+
+main article p {
+    font-family: sans-serif;
+    color: white;
+}
+
+main article label {
+    margin-top: 1.5rem;
+    margin-bottom: .3rem;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+main article input {
+    width: 30%;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+
+button {
+    padding: 1rem 2rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    border: 1px solid white;
+    border-radius: 2rem;
+    background-color: transparent;
+}
+
+button:hover {
+    background-color: white;
+    color: rgb(42, 7, 56);
+    transition: .5s;
+}
+
+#resultadoimc {
+    margin-bottom: 1rem;
+}
+
+#resultadocategoria {
+    font-weight: bold;
+}
